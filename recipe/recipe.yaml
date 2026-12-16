@@ -1,5 +1,5 @@
 context:
-  version: "7.19.5"
+  version: "7.19.6"
 
 package:
   name: aws-vault
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/ByteNess/aws-vault/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: a56bf86de09fba6d725846b8fa52667d6fcf0c8deb1c2d0bac95d6617e6a8ba1
+    sha256: 4dd9425319ec892720ef023f62cebb69465d6436959a52b4de8b25b1cb5c5643
     target_directory: src
   - if: win
     then:
